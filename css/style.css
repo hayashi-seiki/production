@@ -926,6 +926,18 @@ footer { text-align: center; padding: 50px; background: #fff; color: #888; font-
 
 /* Grid areas */
 .detail-container .project-info { grid-area: info; }
+/* 複数のhero画像をひとつのGrid領域にまとめ、縦に並べる */
+.detail-container .hero-images {
+    grid-area: hero;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+}
+.detail-container .hero-images > .hero-image {
+    width: 100%;
+    margin: 0;
+}
 .detail-container .project-description { grid-area: desc; }
 .detail-container .hero-image { grid-area: hero; }
 .detail-container .main-image { grid-area: main; }
